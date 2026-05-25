@@ -1,0 +1,10 @@
+arthamatic operaters
++  __add__
+-  __sub__
+*  __mul__
+/  __
+
+
+>   __gt__
+<   __lt__
+>=   __ge__
